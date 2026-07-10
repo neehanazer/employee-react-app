@@ -4,7 +4,7 @@ import NavBar from './NavBar'
 const AddEmployee = () => {
   return (
     <div>
-        
+       <NavBar/> 
       <div classNameName="container" style={{padding:10,margin:50}}>
         <h1 style={{marginBottom:50}}>Employee Registration</h1>
         <div className="row g-3 ">

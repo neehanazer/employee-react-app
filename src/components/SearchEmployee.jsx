@@ -21,7 +21,7 @@ const SearchEmployee = () => {
 
 
                         <label for="" className="form-label"></label>
-                        <button className="btn btn-success">Search</button>
+                        <button className="btn btn-primary">Search</button>
 
                     </div>
                 </div>

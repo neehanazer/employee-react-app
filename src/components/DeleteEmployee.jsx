@@ -4,7 +4,7 @@ import NavBar from './NavBar'
 const DeleteEmployee = () => {
   return (
     <div>
-        
+        <NavBar/>
       <div classNameName="container" style={{padding:10,margin:50}}>
         <h1 style={{marginBottom:50}}>Delete Employee</h1>
         <div className="row g-3 ">
@@ -21,7 +21,7 @@ const DeleteEmployee = () => {
 
 
                         <label for="" className="form-label"></label>
-                        <button className="btn btn-success">Delete</button>
+                        <button className="btn btn-danger">Delete</button>
 
                     </div>
                 </div>

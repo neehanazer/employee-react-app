@@ -17,7 +17,7 @@ function App() {
     <BrowserRouter>
     <Routes>
   {/* <Route index element={<StepOne />} /> */}
-  <Route path="add" element={<AddEmployee />} />
+  <Route path="/" element={<AddEmployee />} />
   <Route path="search" element={<SearchEmployee />} />
   <Route path="delete" element={<DeleteEmployee />} />
 </Routes>
